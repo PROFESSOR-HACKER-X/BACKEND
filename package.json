@@ -1,0 +1,16 @@
+{
+  "name": "— 𝙋𝙍𝙊𝙁𝙀𝙎𝙎𝙊𝙍-𝙋𝘼𝙍𝙄",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "— 𝙋𝙍𝙊𝙁𝙀𝙎𝙎𝙊𝙍-𝙋𝘼𝙍𝙄",
+  "license": "ISC",
+  "dependencies": {
+    "@types/node": "^22.13.11",
+    "telegraf": "^4.16.3"
+  }
+}
